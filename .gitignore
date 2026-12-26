@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Logs and feedback
+logs/*
+!logs/.gitkeep
+
+# Downloaded data
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated charts
+output/charts/*
+!output/charts/.gitkeep

@@ -1,0 +1,33 @@
+
+[
+    {
+        "id": "TEST001",
+        "question": "How many records are available in the dataset and what is the date range?",
+        "required_tools": [
+            "get_dataset_overview"
+        ]
+    },
+    {
+        "id": "TEST002",
+        "question": "Which season has the highest average hourly bike rental demand?",
+        "required_tools": [
+            "compare_seasons"
+        ]
+    },
+    {
+        "id": "TEST003",
+        "question": "Compare average bike rental demand across the different weather categories.",
+        "required_tools": [
+            "analyse_weather"
+        ]
+    },
+    {
+        "id": "TEST004",
+        "question": "Compare working-day and non-working-day demand. Identify the peak hour for each, calculate the percentage difference, and generate separate hourly charts.",
+        "required_tools": [
+            "compare_day_types",
+            "generate_chart",
+            "generate_chart"
+        ]
+    }
+]
